@@ -47,7 +47,7 @@ SELECT
 	ORDER BY Total_sales, Persentase_Region DESC;
 ```
 
-5. **Berapakah rata-rata total penjualan dari setiap penjualan **:
+5. **Berapakah rata-rata total penjualan dari setiap penjualan**:
 ```sql
 SELECT
 	category,
